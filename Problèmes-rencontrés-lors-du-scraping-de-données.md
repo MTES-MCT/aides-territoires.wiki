@@ -106,3 +106,15 @@ Les données sont très souvent proposées sous une forme non structurée, par e
 
 Il est rare que notre modèle de données corresponde exactement aux données proposées par les apporteurs. Pour obtenir une correspondance, une action manuelle est souvent nécessaire.
 
+### Scraping de données
+
+Quand les données ne sont pas mises à disposition par l'éditeur dans un format réutilisable (api, json, xml, etc.), notre dernier recours est d'utiliser le *scraping* qui consiste à créer un script qui navigue sur le site Web de l'éditeur pour en extraire les données.
+
+Pour faciliter le développement, nous nous basons sur la [librairie Scrapy](https://scrapy.org/).
+
+Le scraping de données ouvre la porte à toute une nouvelle série de challenges technique.
+
+Le scraper peut-être vu comme un navigateur automatisé *sans javascript*. Beaucoup de sites d'éditeur sont mal conçus ou dysfonctionnels et ne fonctionne pas sans javascript (e.g pagination en ajax).
+
+Certains sites utilisent des scripts de protection des adresses email qui obfusquent les adresses de contact.
+
