@@ -36,7 +36,7 @@ Cette liste est destinée à des éditeurs de données qui voudraient améliorer
 
 ### Structuration des données
 
-- [ ] la donnée est découpée en différents « champs » dûment étiquetés (champ spécifique dans l'api, colonne css, balisage dédiée sur la page web, etc.).
+- [ ] la donnée est structurée en différents « champs » dûment étiquetés (champ spécifique dans l'api, colonne csv, balisage dédiée sur la page web, etc.).
 - [ ] la donnée est découpée avec une granularité suffisante (Ex: dans les informations de contact, on peut distinguer, le téléphone, l'email, le nom de la personne à contacter, etc.).
 - [ ] la donnée est « propre » (e.g pas de scripts, de html à balises spécifiques dans la description de l'Aide)
 - [ ] les données sont fournies dans des formats standardisés (e.g ISO 8601 pour les dates, format international pour les téléphones, etc.)
@@ -45,3 +45,4 @@ Cette liste est destinée à des éditeurs de données qui voudraient améliorer
 
 - [ ] les conditions de récupération des données sont dûment stipulées (e.g présence d'une [licence de partage](https://www.etalab.gouv.fr/licence-ouverte-open-licence) ouverte)
 - [ ] les Aides disposent d'url dédiées qui permettent d'établir des liens vers la donnée originale
+- [ ] d'éventuelles modifications du format de partage / de l'api ne cassent pas les scripts d'import existants
