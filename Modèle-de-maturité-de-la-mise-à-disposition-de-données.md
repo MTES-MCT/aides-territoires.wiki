@@ -2,7 +2,7 @@ Ce document décrit un ensemble de bonnes pratiques à l'usage des apporteurs qu
 
 ## Échelle de maturité du partage des données
 
-On peut définir une échelle indicative de maturité technique permettant d'évaluer la facilité de réutilisation des données publiées par un producteur.
+On peut définir une échelle indicative de maturité technique permettant d'évaluer la facilité de réutilisation des données publiées par un producteur, s'inspirant du [modèle proposé par Tim Berners-Lee](https://5stardata.info/fr/).
 
 Niveau 0 : Les données ne sont pas publiées du tout.
 
@@ -17,3 +17,4 @@ Niveau 4 : Les données sont publiées dans un format structuré mais nécessita
 Niveau 5 : Les données sont correctement structurées, identifiées, et publiées dans un format dédié au traitement machine. Exemple : publication de données au format Json, xml, etc.
 
 Niveau 6 : Les données sont structurées, publiées dans un format dédié au traitement machine et manipulables grâce à une API spécifique. Exemple : mise en place d'un *endpoint* REST.
+
