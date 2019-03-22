@@ -1,0 +1,1 @@
+Ce document décrit un ensemble de bonnes pratiques à l'usage des apporteurs qui veulent s'assurer que leurs données soient facilement réutilisables par des tiers via un traitement automatisé.
