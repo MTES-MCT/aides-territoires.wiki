@@ -1,0 +1,1 @@
+Cette page permet de lister quelques uns des problèmes techniques rencontrés lors de la récupération automatique de données (*scraping*) et les moyens de contournement utilisés pour les contourner.
