@@ -10,7 +10,7 @@ Niveau 1 : Les données sont publiées dans un format qui interdit toute mise en
 
 Niveau 2 : Les données sont publiées dans un format qui rend la mise en place d'un traitement quasi-impossible ou immensément coûteux. Exemple : publications de données non structurées dans des fichiers pdfs.
 
-Niveau 3 : Les données sont publiées dans un format non structuré mais permettant leur récupération. Exemple : publication non structurée sur un site Web.
+Niveau 3 : Les données sont publiées dans un format non structuré mais permettant leur récupération automatique. Exemple : publication non structurée sur un site Web.
 
 Niveau 4 : Les données sont publiées dans un format structuré mais nécessitant un traitement lourd spécifique. Exemple : publication sur page Web correctement référencée et dûment balisée, publication de fichiers excel correctement construits, etc.
 
@@ -18,3 +18,30 @@ Niveau 5 : Les données sont correctement structurées, identifiées, et publié
 
 Niveau 6 : Les données sont structurées, publiées dans un format dédié au traitement machine et manipulables grâce à une API spécifique. Exemple : mise en place d'un *endpoint* REST.
 
+## *Checklist* à l'intention des éditeurs de données
+
+Cette liste est destinée à des éditeurs de données qui voudraient améliorer la qualité et la réutilisabilité de leurs données publiées.
+
+### Accès aux données
+
+- [ ] les Aides sont listées à un emplacement centralisé (API, fichier json, page Web, etc.)
+- [ ] les Aides sont publiées dans un format ouvert et structuré (API, json, xml, pas de excel)
+- [ ] les Aides sont accessible via un traitement automatisable (e.g pas de pagination en ajax, pas de captcha)
+
+### Identification des Aides
+
+- [ ] chaque Aide est identifiable grâce à une référence unique (identifiant numérique, référence…).
+- [ ] la date de publication initiale de l'Aide est indiquée.
+- [ ] la date de dernière mise à jour de l'Aide est indiquée.
+
+### Structuration des données
+
+- [ ] la donnée est découpée en différents « champs » dûment étiquetés (champ spécifique dans l'api, colonne css, balisage dédiée sur la page web, etc.).
+- [ ] la donnée est découpée avec une granularité suffisante (Ex: dans les informations de contact, on peut distinguer, le téléphone, l'email, le nom de la personne à contacter, etc.).
+- [ ] la donnée est « propre » (e.g pas de scripts, de html à balises spécifiques dans la description de l'Aide)
+- [ ] les données sont fournies dans des formats standardisés (e.g ISO 8601 pour les dates, format international pour les téléphones, etc.)
+
+### Condition de partage des données
+
+- [ ] les conditions de récupération des données sont dûment stipulées (e.g présence d'une [licence de partage](https://www.etalab.gouv.fr/licence-ouverte-open-licence) ouverte)
+- [ ] les Aides disposent d'url dédiées qui permettent d'établir des liens vers la donnée originale
