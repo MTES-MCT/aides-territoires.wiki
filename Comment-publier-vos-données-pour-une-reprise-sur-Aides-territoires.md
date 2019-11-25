@@ -24,4 +24,4 @@ Nous proposons une API de type REST avec plusieurs urls (*endpoints*) vous perm
 
 L'utilisation de l'API nécessite la création préalable d'un compte sur Aides-territoires et d'un jeton d'authentification (*token*) à inclure dans vos requêtes.
 
-Les aides crées sont automatiquement liées à votre compte.
+Les aides créées sont automatiquement liées à votre compte.
