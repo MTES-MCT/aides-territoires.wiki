@@ -25,3 +25,23 @@ Nous proposons une API de type REST avec plusieurs urls (*endpoints*) vous perm
 L'utilisation de l'API nécessite la création préalable d'un compte sur Aides-territoires et d'un jeton d'authentification (*token*) à inclure dans vos requêtes.
 
 Les aides créées sont automatiquement liées à votre compte.
+
+## Publication de vos données
+
+Dans ce mode de fonctionnement, vous êtes responsables de la publication de vos données dans un fichier :
+
+ - dans un format structuré (json ou xml) ;
+ - accessible publiquement (via une url) ;
+ - contenant des données complètes et qualitatives.
+
+Nous nous chargerons ensuite d'importer ce fichier à intervalle régulier (quotidien ou hebdomadaire) pour re-publier les donées sur Aides-territoires.
+
+Dans ce mode, nous sommes tributaires de la qualité des données que vous mettez à votre disposition. Par ailleurs, nous travaillons avec de nombreux porteurs d'aides, aussi plus nous devons déployer d'effort pour re-traiter les données de chaque porteur, plus cela impacte notre capacité à publier des données complètes et qualitatives, et moins nous sommes en mesure d'assurer notre mission de service au public.
+
+Par conséquent, plus le modèle de données que vous mettrez à disposition se rapprochera du notre, mieux nous pourrons traiter vos données.
+
+**Nous contacter pour obtenir un exemple de fichier correspondant au mieux à notre modèle de données actuel.**
+
+Nous avons [compilé une *checklist* de points à vérifier](https://github.com/MTES-MCT/aides-territoires/wiki/Mod%C3%A8le-de-maturit%C3%A9-de-la-mise-%C3%A0-disposition-de-donn%C3%A9es) pour vous aider à vérifier la qualité de publication de vos données.
+
+Nous avons également [référencé des erreurs courantes](https://github.com/MTES-MCT/aides-territoires/wiki/Probl%C3%A8mes-rencontr%C3%A9s-lors-du-scraping-de-donn%C3%A9es), les mesures que nous sommes obligés de prendre pour les contourner, et la manière dont cela impacte la donnée publiée sur Aides-territoires.
