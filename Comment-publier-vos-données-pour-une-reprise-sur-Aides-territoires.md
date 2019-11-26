@@ -13,7 +13,7 @@ Dans le second mode, nous sommes responsables de la récupération, le retraitem
 
 ## Mode 1. Interfaçage avec notre API de publication
 
-**Note : API en cours de développement, nous contacter puor plus de détails.**
+**Note : API en cours de développement, nous contacter pour plus de détails.**
 
 Nous proposons une API de type REST avec plusieurs urls (*endpoints*) vous permettant les actions suivantes :
 
@@ -34,9 +34,9 @@ Dans ce mode de fonctionnement, vous êtes responsables de la publication de vos
  - accessible publiquement (via une url) ;
  - contenant des données complètes et qualitatives.
 
-Nous nous chargerons ensuite d'importer ce fichier à intervalle régulier (quotidien, hebdomadaire, mensuel, à définir ensembles) pour re-publier les donées sur Aides-territoires.
+Nous nous chargerons ensuite d'importer ce fichier à intervalle régulier (quotidien, hebdomadaire, mensuel, à définir ensembles) pour re-publier les données sur Aides-territoires.
 
-Dans ce mode, nous sommes tributaires de la qualité des données que vous mettez à votre disposition. Par ailleurs, nous travaillons avec de nombreux porteurs d'aides, aussi plus nous devons déployer d'effort pour re-traiter les données de chaque porteur, plus cela impacte notre capacité à publier des données complètes et qualitatives, et moins nous sommes en mesure d'assurer notre mission de service au public.
+Dans ce mode, nous sommes tributaires de la qualité des données que vous mettez à notre disposition. Par ailleurs, nous travaillons avec de nombreux porteurs d'aides, aussi plus nous devons déployer d'effort pour re-traiter les données de chaque porteur, plus cela impacte notre capacité à publier des données complètes et qualitatives, et moins nous sommes en mesure d'assurer notre mission de service au public.
 
 Par conséquent, plus le modèle de données que vous mettrez à disposition se rapprochera du notre, mieux nous pourrons traiter vos données.
 
