@@ -11,7 +11,7 @@ Le premier mode vous offre le plus de souplesse : vous êtes libre de publier /
 
 Dans le second mode, nous sommes responsables de la récupération, le retraitement, la mise en forme et la publication des données. Dans la mesure ou nous travaillons avec un grand nombre de porteurs d'aides, cette solution réduit fortement notre capacité à publier des données complètes et qualitatives. Par ailleurs, nous serons tributaires de la qualité des données fournies.
 
-## Interfaçage avec notre API de publication
+## Mode 1. Interfaçage avec notre API de publication
 
 **Note : API en cours de développement, nous contacter puor plus de détails.**
 
@@ -26,7 +26,7 @@ L'utilisation de l'API nécessite la création préalable d'un compte sur Aides-
 
 Les aides créées sont automatiquement liées à votre compte.
 
-## Publication de vos données
+## Mode 2. Publication de vos données
 
 Dans ce mode de fonctionnement, vous êtes responsables de la publication de vos données dans un fichier :
 
