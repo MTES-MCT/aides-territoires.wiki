@@ -1,4 +1,4 @@
-Ce document s'adresse aux porteurs d'aides qui voudraient nous permettre de re-publier leurs aides sur Aides-territoires.
+Ce document s'adresse aux porteurs d'aides qui voudraient mettre en place un système de re-publication automatique de leurs aides sur Aides-territoires.
 
 ## Préambule
 
