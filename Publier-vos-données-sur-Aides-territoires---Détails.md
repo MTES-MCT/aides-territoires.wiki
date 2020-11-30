@@ -14,6 +14,18 @@ Voici une recommandation sur les champs des données à présenter.
 
 | Champs | Format | Description |
 | --- | --- | --- |
-| id | numérique | Identifiant unique |
-| Name | texte, max 180 caractères | Le titre doit commencer par un verbe à l’infinitif pour que l'objectif de l'aide soit explicite vis-à-vis de ses bénéficiaires |
-|
+| `id` | numérique | Identifiant unique |
+| `name` | texte, max 180 caractères | Le titre doit commencer par un verbe à l’infinitif pour que l'objectif de l'aide soit explicite vis-à-vis de ses bénéficiaires |
+| `description` | texte | Description complète de l'aide et de ses objectifs |
+| `eligibility` | texte | Éligibilité |
+| `application_url` |  url | Lien vers une démarche en ligne |
+| `start_date` | date | Date d'ouverture. À quelle date l'aide est-elle ouverte aux candidatures ? |
+| `predeposit_date` | date | Date de pré-dépôt. Quelle est la date de pré-dépôt des dossiers, si applicable ?|
+| `submission_deadline` | date | Date de clôture. Quelle est la date de clôture de dépôt des dossiers ? |
+| `subvention_rate_lower_bound` | text | Valeur minimale de la subvention |
+| `subvention_rate_upper_bound` | text | Valeur maximale de la subvention |
+| `contact` | text | Contact |
+| `recurrence` | text | Récurrence |
+| `project_examples` | text | Exemples de projets réalisables |
+
+
