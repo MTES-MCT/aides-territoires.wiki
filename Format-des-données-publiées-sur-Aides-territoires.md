@@ -1,5 +1,3 @@
-# Requis pour importer des données sur Aides-territoires
-
 Cette page donne les détails des données attendues lorsque l'on cherche à intégrer, sur le site d'Aides Territoires, de données provenant d'organismes partenaires.
 
 
