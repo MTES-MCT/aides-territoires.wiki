@@ -19,8 +19,8 @@ Voici une recommandation sur les champs des données à présenter.
 | `start_date` | date | Date d'ouverture. À quelle date l'aide est-elle ouverte aux candidatures ? |
 | `predeposit_date` | date | Date de pré-dépôt. Quelle est la date de pré-dépôt des dossiers, si applicable ?|
 | `submission_deadline` | date | Date de clôture. Quelle est la date de clôture de dépôt des dossiers ? |
-| `subvention_rate_lower_bound` | text | Valeur minimale de la subvention |
-| `subvention_rate_upper_bound` | text | Valeur maximale de la subvention |
+| `subvention_rate_lower_bound` | text | Taux minimale de la subvention |
+| `subvention_rate_upper_bound` | text | Taux maximale de la subvention |
 | `contact` | text | Contact |
 | `recurrence` | text | Récurrence |
 | `project_examples` | text | Exemples de projets réalisables |
