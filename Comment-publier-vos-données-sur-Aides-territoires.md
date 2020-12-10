@@ -7,33 +7,33 @@ Cette page est consacrée à l'intégration, sur le site d'Aides Territoires, de
 Les données présentées sur le site Aides Territoires proviennent de plusieurs source :
 
 1. La saisie manuelle via le formulaire de publication du site.
-1. Vous pouvez publier vos données dans un fichier au format structuré (json, xml) que nous nous chargerons d'importer régulièrement.
-1. Vous pouvez utiliser notre API de publication pour publier directement vos données sur Aides-territoires.
+1. Des fichiers au format structuré (json, xml) que nous nous chargeons d'importer régulièrement.
+1. L’API de publication pour faire le lien automatique entre les données de nos partenaires et les données d’Aides-territoires.
 
 ### 1. Saisir manuellement les données
 
-Les porteurs d'aides qui ont créé un compte sur Aides Territoire peuvent saisir un formulaire pour publier une aide.
+Les porteurs d'aides qui souhaitent référencer manuellement leurs dispositifs doivent se créer un compte sur Aides-territoires et saisir les champs du formulaire en ligne : https://aides-territoires.beta.gouv.fr/aides/publier/
 
 
-### 2. Importer de vos données via un fichier json ou xml
+### 2. Importer les données via un fichier json ou xml
 
 L'organisme partenaire publie ses données dans un fichier au format structuré (json, xml) que nous nous chargerons d'importer.
 
 L'équipe technique d'Aides Territoire mets en place le mécanisme d'import qui permet de récupérer les données fournies par le partenaire et de les importer automatiquement dans la base de données.
 
-L'organisme partenaire est responsables de la publication de vos données dans un fichier :
+Le fichier doit :
 
-- Dans un format structuré (json ou xml) ;
-- Accessible publiquement (via une url) ;
-- Contenant des données complètes et qualitatives.
+- Être publié dans un format structuré (json ou xml) ;
+- Être accessible publiquement (via une url) ;
+- Contenir des données complètes et qualitatives.
 
-Aides-territoires se charge ensuite d'importer ce fichier à intervalle régulier (quotidien, hebdomadaire, mensuel, à définir ensembles) pour re-publier les données sur Aides-territoires.
+Aides-territoires se charge ensuite d'importer ce fichier à intervalle régulier (quotidien, hebdomadaire ou mensuel, en fonction de ce que nous définissons ensemble) pour mettre à jour les données sur Aides-territoires.
 
-Dans ce mode, nous sommes tributaires de la qualité des données que l'organisme partenaire met à notre disposition. Par ailleurs, nous travaillons avec de nombreux porteurs d'aides, aussi plus nous devons déployer d'effort pour re-traiter les données de chaque porteur, plus cela impacte notre capacité à publier des données complètes et qualitatives, et moins nous sommes en mesure d'assurer notre mission de service au public.
+Aides-territoires est ici tributaire de la qualité des données que l'organisme partenaire met à disposition. Par ailleurs, nous travaillons avec de nombreux porteurs d'aides, aussi plus nous devons déployer d'effort pour re-traiter les données de chaque porteur, plus cela impacte notre capacité à publier des données complètes et qualitatives, et moins nous sommes en mesure d'assurer notre mission de service au public.
 
 Par conséquent, plus le modèle de données que vous mettrez à disposition se rapprochera du notre, mieux nous pourrons traiter vos données.
 
-- **Nous contacter pour obtenir un exemple de fichier correspondant au mieux à notre modèle de données actuel.**
+- **Nous contacter pour obtenir un exemple de fichier correspondant au mieux à notre modèle de données actuel : aides-territoires@beta.gouv.fr**
 
 - Plus de détails concernant la présentation des données sont disponibles sur cette page : [Format des données publiées sur Aides territoires](https://github.com/MTES-MCT/aides-territoires/wiki/Format-des-donn%C3%A9es-publi%C3%A9es-sur-Aides-territoires)
 
