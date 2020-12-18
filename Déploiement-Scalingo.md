@@ -1,13 +1,15 @@
-## Installer Aides-territoires sur Scalingo
+Ce document aborde l'installation de Aides-territoires sur Scalingo.
 
 ## Variables d'environnement
 
 Les variables d'environnement sont définies dans la plateforme Scalingo via l'interface web.
 
+Pour plus d'information : https://doc.scalingo.com/platform/app/environment
+
 Nous maintenons dans le fichier `.env.scalingo.example`, une liste de ces variables.
 Ce fichier sera bien utile s'il faut installer une instance Sacalingo "from scratch".
 
-### Tester les configuration Scalingo depuis une machine locale
+### Tester les configurations Scalingo depuis une machine locale
 
 Pour récupérer en local les variables déjà mises en place sur Scalingo, on peut faire ceci :
 
@@ -23,14 +25,16 @@ On peut utiliser l'options `--settings core.settings.scalingo`, par exemple comm
     ./manage.py runserver 0:8000 --settings core.settings.scalingo
 
 
-### À propos des alias
+### À propos des alias de variables
+
+Scalingo permet d'utiliser des alias comme ceci :
+
+    DATABASE_URL=$SCALINGO_POSTGRESQL_URL
+
+Nous évitons de le faire, parce que ce notation n'est pas possible quand on veut utiliser le fichier dotenv `.env.scalingo` comme source pour les charger les variables d'environnent.
 
 
-Remarques 
-DATABASE_URL=$SCALINGO_POSTGRESQL_URL
-
-
-### Base de données
+## Base de données
 
 Lors de l'installation initiale de la base de données, il faut faire ceci :
 
@@ -42,3 +46,30 @@ Lors de l'installation initiale de la base de données, il faut faire ceci :
 Dans les fichiers `settings.scalingo` nous utilisons la librairie standard python `pathlib` pour manipuler les répertoires.
 Il faut savoir que `unipath` ne fonctionne pas bien sur Scalingo.
 
+
+## À propos de PROJECT_DIR
+
+Nous avons cette variable d'environnement pour indiquer à Scalingo où trouver les fichiers d'installation :
+
+    PROJECT_DIR=src
+
+
+Pour plus de détail : https://doc.scalingo.com/platform/getting-started/common-deployment-errors#project-in-a-subdirectory
+
+## À propos de Pipefile et packages.json
+
+Les fichiers Pipefile et packages.json doivent se trouver dans du `PROJECT_DIR`.
+
+Remarque : actuellement, nous pour un symlink pour rendre `Pipefile` et `Pipefile.lock` disponible à deux endroit :
+- À la racine du projet pour l'installation classique de Aides-territoire
+- Dans le sous-dossier `src` pour l'installation Scalingo
+
+## À propos des fichiers d'installation Scalingo
+
+En plus de `core.settings.scalingo`, `Pipefile`, `packages.json`, Scalingo utilise aussi les fichiers suivants : 
+
+- `.buildpacks` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/.buildpacks
+- `Aptfile` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/Aptfile
+- `Procfile` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/Procfile
+- `core/wsgi_scalingo.py` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/core/wsgi_scalingo.py
+- `scripts/postdeploy.sh` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/scripts/postdeploy.sh
