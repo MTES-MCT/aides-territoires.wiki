@@ -66,10 +66,13 @@ Remarque : actuellement, nous pour un symlink pour rendre `Pipefile` et `Pipefil
 
 ## À propos des fichiers d'installation Scalingo
 
-En plus de `core.settings.scalingo`, `Pipefile`, `packages.json`, Scalingo utilise aussi les fichiers suivants : 
+Voici une liste de fichiers utiles à connaitre quand on s'intéresse à l'installation Scalingo:
 
 - `.buildpacks` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/.buildpacks
 - `Aptfile` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/Aptfile
 - `Procfile` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/Procfile
+- `Pipefile` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/Pipefile
+- `packages.json` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/packages.json
 - `core/wsgi_scalingo.py` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/core/wsgi_scalingo.py
+- `core.settings.scalingo` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/core.settings.scalingo
 - `scripts/postdeploy.sh` : https://github.com/MTES-MCT/aides-territoires/blob/master/src/scripts/postdeploy.sh
