@@ -41,6 +41,36 @@ Lors de l'installation initiale de la base de données, il faut faire ceci :
     scalingo --app aides-territoires pgsql-console
     aides_terri=> CREATE extension pg_trgm;
 
+
+## Copie de la base de donnée vers Scalingo
+
+Notes : Il faut utiliser postgresql-client > 11
+
+Le principe : 
+
+- Faire un dump d'un DB qui est déjà bien fournie en données - par exemple le site de prod.
+- Récupérer ce fichier dump
+- Faire un tunnel vers la DB Scalingo
+- Faire une restore de la DB
+
+
+    # Faire un dump de la DB depuis la prod
+    ssh <host-with-full-db>
+    pg_dump -U aides -h localhost --clean --if-exists --format c --dbname aides --no-owner --no-privileges --no-comments --exclude-schema 'information_schema' --exclude-schema '^pg_*' --exclude-table-data=django_session --exclude-table-data=actstream_action  --file /tmp/dump.pgsql
+    exit
+
+# Sur un terminal séparé de la machine locale, ouvrir un tunnel
+
+    scalingo -a aides-territoires db-tunnel SCALINGO_POSTGRESQL_URL
+
+
+# Depuis un autre terminal de la machine locale, faire un restore
+
+    scp <host-with-full-db>:/tmp/dump.pgsql .
+    export DATABASE_URL=<TODO>
+    pg_restore --clean --if-exists --no-owner --no-privileges --no-comments --dbname $DATABASE_URL dump.pgsql
+
+
 ## À propos de pathlib
 
 Dans les fichiers `settings.scalingo` nous utilisons la librairie standard python `pathlib` pour manipuler les répertoires.
