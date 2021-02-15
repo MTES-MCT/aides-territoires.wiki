@@ -54,21 +54,23 @@ Le principe :
 - Faire une restore de la DB
 
 
-    # Faire un dump de la DB depuis la prod
+Faire un dump de la DB depuis la prod
+
     ssh <host-with-full-db>
-    pg_dump -U aides -h localhost --clean --if-exists --format c --dbname aides --no-owner --no-privileges --no-comments --exclude-schema 'information_schema' --exclude-schema '^pg_*' --exclude-table-data=django_session --exclude-table-data=actstream_action  --file /tmp/dump.pgsql
+    pg_dump -U aides -h localhost --clean --if-exists --format c --dbname aides --no-owner --no-privileges --no-comments --exclude-schema 'information_schema' --exclude-table-data=django_session --file /tmp/dump.pgsql
     exit
 
-# Sur un terminal séparé de la machine locale, ouvrir un tunnel
+Sur un terminal séparé de la machine locale, ouvrir un tunnel
 
     scalingo -a aides-territoires db-tunnel SCALINGO_POSTGRESQL_URL
 
 
-# Depuis un autre terminal de la machine locale, faire un restore
+Depuis un autre terminal de la machine locale, récupérer le dump et faire un restore.
+Attention cette commande `pg_restore` peut prendre plusieurs minutes.
 
     scp <host-with-full-db>:/tmp/dump.pgsql .
-    export DATABASE_URL=<TODO>
-    pg_restore --clean --if-exists --no-owner --no-privileges --no-comments --dbname $DATABASE_URL dump.pgsql
+    export DATABASE_URL=postgresql://<username>:<password>@127.0.0.1:10000/<db>
+    pg_restore --clean --if-exists --no-owner --no-privileges --no-comments --dbname $DATABASE_URL /tmp/dump.pgsql
 
 
 ## À propos de pathlib
