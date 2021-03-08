@@ -62,6 +62,7 @@ Faire un dump de la DB depuis la prod
 
 Sur un terminal séparé de la machine locale, ouvrir un tunnel
 
+    export SCALINGO_POSTGRESQL_URL=<SCALINGO_POSTGRESQL_URL>
     scalingo -a aides-territoires db-tunnel SCALINGO_POSTGRESQL_URL
 
 
