@@ -73,6 +73,26 @@ Attention cette commande `pg_restore` peut prendre plusieurs minutes.
     export DATABASE_URL=postgresql://<username>:<password>@127.0.0.1:10000/<db>
     pg_restore --clean --if-exists --no-owner --no-privileges --no-comments --dbname $DATABASE_URL /tmp/dump.pgsql
 
+## Copie d'une app de la base de données et insertion de la copie dans la base de données de Scalingo
+
+1/ Dump d’une app de la Base de données de production
+(exemple avec l’app projects)
+
+    dumpdata projects --settings=core.settings.production > /tmp/projects.json
+
+2/ Connexion au One-off-container Scalingo
+
+    scalingo --app aides.territoires run bash
+
+3/ Upload du dump vers le One-Off-Container
+(le fichier uploadé sera stocké dans le dossier /tmp/uploads)
+
+    scalingo --app aides-territoires run --file /tmp/projects.json bash
+
+5/ Injection du dump dans la Bdd Scalingo
+
+    ./manage.py loaddata projects.json
+
 
 ## À propos de pathlib
 
