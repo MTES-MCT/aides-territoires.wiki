@@ -75,21 +75,25 @@ Attention cette commande `pg_restore` peut prendre plusieurs minutes.
 
 ## Copie d'une app de la base de données et insertion de la copie dans la base de données de Scalingo
 
-1/ Dump d’une app de la Base de données de production
+1. Dump d’une app de la Base de données de production
 (exemple avec l’app projects)
 
     dumpdata projects --settings=core.settings.production > /tmp/projects.json
 
-2/ Connexion au One-off-container Scalingo
+1. Récupérer le 
+
+    scp <host>:/tmp/projects.dump /tmp/projects.json
+ 
+1. Connexion au One-off-container Scalingo
 
     scalingo --app aides.territoires run bash
 
-3/ Upload du dump vers le One-Off-Container
+1. Upload du dump vers le One-Off-Container
 (le fichier uploadé sera stocké dans le dossier /tmp/uploads)
 
     scalingo --app aides-territoires run --file /tmp/projects.json bash
 
-5/ Injection du dump dans la Bdd Scalingo
+1. Injection du dump dans la Bdd Scalingo
 
     ./manage.py loaddata /tmp/uploads/projects.json
 
