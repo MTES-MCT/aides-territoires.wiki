@@ -91,7 +91,7 @@ Attention cette commande `pg_restore` peut prendre plusieurs minutes.
 
 5/ Injection du dump dans la Bdd Scalingo
 
-    ./manage.py loaddata projects.json
+    ./manage.py loaddata /tmp/uploads/projects.json
 
 
 ## À propos de pathlib
