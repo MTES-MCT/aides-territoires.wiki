@@ -86,7 +86,7 @@ Attention cette commande `pg_restore` peut prendre plusieurs minutes.
  
 3) Connexion au One-off-container Scalingo
 
-    scalingo --app aides.territoires run bash
+    scalingo --app aides-territoires run bash
 
 4) Upload du dump vers le One-Off-Container
 (le fichier uploadé sera stocké dans le dossier /tmp/uploads)
