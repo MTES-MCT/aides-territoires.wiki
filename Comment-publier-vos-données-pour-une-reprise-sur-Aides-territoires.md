@@ -7,8 +7,8 @@ Cette page est consacrée à l'intégration, sur le site d'Aides Territoires, de
 Les données présentées sur le site Aides Territoires proviennent de plusieurs source :
 
 1. La saisie manuelle via le formulaire de publication du site.
-1. Des fichiers au format structuré (json, xml) que nous nous chargeons d'importer régulièrement.
-1. L’API de publication pour faire le lien automatique entre les données de nos partenaires et les données d’Aides-territoires.
+2. Des fichiers au format structuré (json, xml) que nous nous chargeons d'importer régulièrement.
+3. L’API de publication pour faire le lien automatique entre les données de nos partenaires et les données d’Aides-territoires.
 
 ### 1. Saisir manuellement les données
 
@@ -44,16 +44,4 @@ Par conséquent, plus le modèle de données que vous mettrez à disposition se 
 
 ### 3. Utiliser l'API de publication Aides-territoires
 
-L'organisme partenaire est libre de publier / éditer / dépublier les aides.
-Cela demande en revanche un développement pour faire l'interface avec l'API de publication.
-
-**Note : API en cours de développement, nous contacter pour plus de détails.**
-
-Nous proposons une API de type REST avec plusieurs urls (*endpoints*) vous permettant les actions suivantes :
-
- * PUT — mettre à jour les données d'une aide existante ;
- * POST — créer une nouvelle aide ;
-
-L'utilisation de l'API nécessite la création préalable d'un compte sur Aides-territoires et d'un jeton d'authentification (*token*) à inclure dans vos requêtes.
-
-Les aides créées sont automatiquement liées à votre compte.
+**Note : API en cours de réflexion, nous contacter pour plus de détails. Nous privilégions actuellement l'ajout manuel d'aides via nos formulaires.**
