@@ -12,8 +12,8 @@
     ```
 
 3. Dans l'admin, retrouver l'alerte qu'on veut envoyer et changer
-    - Activer l'alerte
-    - Mettre la date de dernier envoie dans le passé
+    - Cocher la checkbox 'confirmée'
+    - Modifier la date de dernière alerte de manière à ce que de nouvelles aides aient été publiées depuis. 
 
 4. Envoyer les alertes:
 
