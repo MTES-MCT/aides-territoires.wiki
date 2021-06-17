@@ -13,7 +13,7 @@
 
 3. Dans l'admin, retrouver l'alerte qu'on veut envoyer et changer
     - Activer l'alerte
-    - Mettre la date de dernier envoie dans le passer
+    - Mettre la date de dernier envoie dans le passé
 
 4. Envoyer les alertes:
 
