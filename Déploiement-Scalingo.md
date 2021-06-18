@@ -7,13 +7,13 @@ Les variables d'environnement sont définies dans la plateforme Scalingo via l'i
 Pour plus d'information : https://doc.scalingo.com/platform/app/environment
 
 Nous maintenons dans le fichier `.env.scalingo.example`, une liste de ces variables.
-Ce fichier sera bien utile s'il faut installer une instance Sacalingo "from scratch".
+Ce fichier sera bien utile s'il faut installer une instance Scalingo "from scratch".
 
 ### Tester les configurations Scalingo depuis une machine locale
 
 Pour récupérer en local les variables déjà mises en place sur Scalingo, on peut faire ceci :
 
-    # Ceci va écraser le fichier `.env.saclingo`
+    # Ceci va écraser le fichier `.env.scalingo`
     # scalingo -app aides-territoires env > .env.scalingo
 
 
@@ -31,7 +31,7 @@ Scalingo permet d'utiliser des alias comme ceci :
 
     DATABASE_URL=$SCALINGO_POSTGRESQL_URL
 
-Nous évitons de le faire, parce que ce notation n'est pas possible quand on veut utiliser le fichier dotenv `.env.scalingo` comme source pour les charger les variables d'environnent.
+Nous évitons de le faire, parce que cette notation n'est pas possible quand on veut utiliser le fichier dotenv `.env.scalingo` comme source pour charger les variables d'environnent.
 
 
 ## Base de données
