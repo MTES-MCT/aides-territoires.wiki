@@ -23,7 +23,7 @@
 
 ### En staging
 
-1. Dans l'admin scalingo (scalingo>NomDeLappReview>Environnement)ne garder dans la variable d'environnement `EMAIL_WHITELIST` que l'adresse email à laquelle on veut envoyer une alerte:
+1. Dans l'admin scalingo (scalingo>NomDeLappReview>Environnement) ne garder dans la variable d'environnement `EMAIL_WHITELIST` que l'adresse email à laquelle on veut envoyer une alerte:
     ```
     EMAIL_WHITELIST=monNom@test.com
     ```
