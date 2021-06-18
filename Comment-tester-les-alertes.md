@@ -11,7 +11,7 @@
     Alert.objects.update(validated=False)
     ```
 
-3. Dans l'admin, retrouver l'alerte qu'on veut envoyer et changer
+3. Dans l'admin, retrouver l'alerte qu'on veut envoyer et :
     - Cocher la checkbox 'confirmée'
     - Modifier la date de dernière alerte de manière à ce que de nouvelles aides aient été publiées depuis. 
 
