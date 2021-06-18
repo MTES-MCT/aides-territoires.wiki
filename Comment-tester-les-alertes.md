@@ -21,3 +21,37 @@
     python3 manage.py send_alerts
     ```
 
+### En staging
+
+1. Dans l'admin scalingo (scalingo>NomDeLappReview>Environnement)ne garder dans la variable d'environnement `EMAIL_WHITELIST` que l'adresse email à laquelle on veut envoyer une alerte:
+
+e.g. `EMAIL_WHITELIST=monNom@test.com`
+
+2. Dans le terminal se connecter à l'app review : 
+
+    ```
+    scalingo --app nomDeLapp run bash
+    ```
+3. Lancer le shell (scalingo n'accepte pas la commande shell_plus)
+
+    ```
+    python3 manage.py shell
+    ```
+
+4. Par précaution passer toutes les alertes en statut "non confirmée"
+
+    ```
+    from alerts.models import * 
+    Alert.objects.update(validated=False)
+    ```
+
+5. Dans l'admin, retrouver l'alerte qu'on veut envoyer et :
+    - Cocher la checkbox 'confirmée'
+    - Modifier la date de dernière alerte de manière à ce que de nouvelles aides aient été publiées depuis. 
+
+6. Sortir du shell et lancer l'envoi des alertes
+
+    ```
+    exit()
+    python3 manage.py send_alerts
+    ```
