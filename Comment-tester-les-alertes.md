@@ -24,8 +24,9 @@
 ### En staging
 
 1. Dans l'admin scalingo (scalingo>NomDeLappReview>Environnement)ne garder dans la variable d'environnement `EMAIL_WHITELIST` que l'adresse email à laquelle on veut envoyer une alerte:
-
-e.g. `EMAIL_WHITELIST=monNom@test.com`
+    ```
+    EMAIL_WHITELIST=monNom@test.com
+    ```
 
 2. Dans le terminal se connecter à l'app review : 
 
