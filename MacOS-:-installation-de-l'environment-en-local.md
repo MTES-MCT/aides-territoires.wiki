@@ -35,6 +35,11 @@ psql -c "CREATE USER aides WITH CREATEDB PASSWORD 'aides';" -U postgres
 psql -c "CREATE DATABASE aides OWNER aides;" -U postgres
 ```
 
+Permet d'avoir un search_vector unaccented (taken from https://stackoverflow.com/a/47248109/4293684 )
+```
+psql -d aides -c 'CREATE TEXT SEARCH CONFIGURATION french_unaccent( COPY = french ); ALTER TEXT SEARCH CONFIGURATION french_unaccent ALTER MAPPING FOR hword, hword_part, word WITH unaccent, french_stem;'
+```
+
 Importer le dump de la base de donnée
 ```
 psql -h localhost -U aides -d aides -f data.sql
