@@ -36,7 +36,7 @@ pipenv sync --dev
 // commande alternative : pipenv install --dev
 
 // pour s'assurer que tous les packets ont bien été installés
-pipenv shell pip freeze
+pipenv run pip freeze
 ```
 
 ## PostgreSQL (base de données)
