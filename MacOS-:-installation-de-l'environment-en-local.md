@@ -85,7 +85,7 @@ pipenv run python manage.py compress (--force ?)
 
 ## Variables d'environment
 
-- Dupliquer .env.example et renommer en .env.local
+- Dupliquer le fichier `.env.example` et renommer en `.env.local`
 - modifier `ALLOWED_HOSTS` : `.aides-territoires.local,aides.francemobilites.fr,aides.local,francemobilites.aides-territoires.local,127.0.0.1`
 - rajouter en bas du fichier `/etc/hosts` (ouvrir avec sudo) : `127.0.0.1 aides-territoires.local francemobilites.aides-territoires.local`
 
