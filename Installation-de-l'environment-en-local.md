@@ -23,20 +23,28 @@ git clone git@github.com:MTES-MCT/aides-territoires.git
 Et rentrer dans le dossier du projet
 ```
 cd aides-territoires
-```
 
-## Installation des dépendances
-
-```
-// se mettre dans le dossier src
+// tout va se passer dans le dossier `/src`
 cd src
+```
 
+## Installation des dépendances python
+
+(Dans le dossier `/src`)
+
+```
 // installer les packages du Pipfile.lock
 pipenv sync --dev
 
 // pour s'assurer que tous les packets ont bien été installés
 pipenv run pip freeze
 ```
+
+## Variables d'environment
+
+- Dupliquer le fichier `.env.example` et renommer en `.env.local`
+- modifier `ALLOWED_HOSTS` : `.aides-territoires.local,aides.francemobilites.fr,aides.local,francemobilites.aides-territoires.local,127.0.0.1`
+- rajouter en bas du fichier `/etc/hosts` (ouvrir avec sudo) : `127.0.0.1 aides-territoires.local francemobilites.aides-territoires.local`
 
 ## PostgreSQL (base de données)
 
@@ -60,9 +68,11 @@ pg_restore --clean --if-exists --no-owner --no-privileges --no-comments -d aides
 Pour réparer des potentiels soucis de privilèges...
 ```
 psql -d aides -c 'GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO aides;'
+psql -d aides -c 'GRANT ALL SEQUENCES ON ALL TABLES IN SCHEMA public TO aides;'
+psql -d aides -c 'GRANT ALL FUNCTIONS ON ALL TABLES IN SCHEMA public TO aides;'
 ```
 
-Lancer les migrations (le dump de la base de donnée est peut-être ancien)
+Lancer les migrations (si le dump de la base de donnée est ancien)
 ```
 pipenv run python manage.py migrate
 ```
@@ -73,7 +83,7 @@ pipenv run python manage.py migrate
 
 ### Traductions
 
-(voir le README)
+(Voir le README. En voie de suppression)
 
 ```
 make makemessages
@@ -86,12 +96,6 @@ pipenv run python manage.py compilemessages
 npm install -g sass
 npm install
 ```
-
-## Variables d'environment
-
-- Dupliquer le fichier `.env.example` et renommer en `.env.local`
-- modifier `ALLOWED_HOSTS` : `.aides-territoires.local,aides.francemobilites.fr,aides.local,francemobilites.aides-territoires.local,127.0.0.1`
-- rajouter en bas du fichier `/etc/hosts` (ouvrir avec sudo) : `127.0.0.1 aides-territoires.local francemobilites.aides-territoires.local`
 
 ## S'assurer que les tests passent
 
