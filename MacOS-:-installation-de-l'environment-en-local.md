@@ -14,7 +14,14 @@ Installer :
 ## Cloner le repository
 
 ```
+git clone https://github.com/MTES-MCT/aides-territoires.git
+
+// ou en ssh
 git clone git@github.com:MTES-MCT/aides-territoires.git
+```
+
+Et rentrer dans le dossier du projet
+```
 cd aides-territoires
 ```
 
