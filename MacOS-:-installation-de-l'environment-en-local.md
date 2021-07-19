@@ -44,11 +44,7 @@ pipenv run pip freeze
 Avoir un postgres qui tourne en local ([Postgres.app](https://postgresapp.com/) par exemple).
 
 ```
-// ajouter des extensions à postgres
-psql --version
-psql -c 'SELECT version();' -U postgres
-psql -d template1 -c 'CREATE EXTENSION IF NOT EXISTS pg_trgm;' -U postgres
-psql -d template1 -c 'CREATE EXTENSION IF NOT EXISTS unaccent;' -U postgres
+// ajouter les extensions (pg_trgm, unaccent, btree_gin) à postgres ? Elles viendront avec le dump
 
 // créer un utilisateur
 psql -c "CREATE USER aides WITH CREATEDB PASSWORD 'aides';" -U postgres
@@ -60,6 +56,11 @@ psql -c "CREATE DATABASE aides OWNER aides;" -U postgres
 Importer le dump de la base de donnée
 ```
 pg_restore --clean --if-exists --no-owner --no-privileges --no-comments -d aides /tmp/dump.pgsql
+```
+
+Pour réparer des potentiels soucis de privilèges...
+```
+psql -d aides -c 'GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO aides;'
 ```
 
 Lancer les migrations (le dump de la base de donnée est peut-être ancien)
