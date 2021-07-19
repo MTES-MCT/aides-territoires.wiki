@@ -70,18 +70,23 @@ pipenv run python manage.py migrate
 
 ## Setups additionnels
 
+(Toujours dans le dossier `/src`)
+
+### Traductions
+
+(voir le README)
+
+Ubuntu : installer `apt get install -y gettext`
+
 ```
-// se mettre dans le dossier src
-cd src
-
-// traductions (voir le README)
 make makemessages
-pipenv run python manage.py compilemessages (?)
+pipenv run python manage.py compilemessages
 
-// Assets
-npm install
+### Frontend assets
+
+```
 npm install -g sass
-pipenv run python manage.py compress (--force ?)
+npm install
 ```
 
 ## Variables d'environment
