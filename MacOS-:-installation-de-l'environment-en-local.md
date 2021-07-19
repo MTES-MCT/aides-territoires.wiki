@@ -1,6 +1,7 @@
-# Aides-territoires : installation de l'environment en local (sous MacOS)
+# Aides-territoires : installation de l'environment en local
 
-(sans lxc)
+- sans lxc
+- testé sous MacOS et Ubuntu
 
 ## Prérequis
 
@@ -9,6 +10,7 @@ Installer :
 - pipenv
 - postgres
 - npm
+- gettext (Ubuntu : `apt get install -y gettext`)
 - geckodriver
 
 ## Cloner le repository
@@ -76,8 +78,6 @@ pipenv run python manage.py migrate
 
 (voir le README)
 
-Ubuntu : installer `apt get install -y gettext`
-
 ```
 make makemessages
 pipenv run python manage.py compilemessages
@@ -95,7 +95,6 @@ npm install
 - Dupliquer le fichier `.env.example` et renommer en `.env.local`
 - modifier `ALLOWED_HOSTS` : `.aides-territoires.local,aides.francemobilites.fr,aides.local,francemobilites.aides-territoires.local,127.0.0.1`
 - rajouter en bas du fichier `/etc/hosts` (ouvrir avec sudo) : `127.0.0.1 aides-territoires.local francemobilites.aides-territoires.local`
-
 
 ## S'assurer que les tests passent
 
