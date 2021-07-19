@@ -81,6 +81,7 @@ Ubuntu : installer `apt get install -y gettext`
 ```
 make makemessages
 pipenv run python manage.py compilemessages
+```
 
 ### Frontend assets
 
@@ -109,3 +110,10 @@ pipenv run python manage.py runserver
 ```
 
 L'application est disponible sur http://127.0.0.1:8000/ ou http://aides-territoires.local:8000/
+
+## Autres commandes utiles
+
+```
+// lancer le shell Django
+pipenv run python manage.py shell
+```
