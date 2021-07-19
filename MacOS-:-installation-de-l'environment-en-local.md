@@ -116,4 +116,10 @@ L'application est disponible sur http://127.0.0.1:8000/ ou http://aides-territoi
 ```
 // lancer le shell Django
 pipenv run python manage.py shell
+
+// créer un superuser (Il pourra se connecter à l'admin. Note : si il y a eu un restore, on peut aussi se connecter avec un utilisateur existant)
+python manage.py createsuperuser --email admin@example.com
+
+// se connecter à l'admin
+http://aides-territoires.local:8000/admin/
 ```
