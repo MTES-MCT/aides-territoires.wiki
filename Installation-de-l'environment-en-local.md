@@ -1,5 +1,3 @@
-# Aides-territoires : installation de l'environment en local
-
 - sans lxc
 - testé sous MacOS et Ubuntu
 
