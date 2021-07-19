@@ -33,7 +33,6 @@ cd src
 
 // installer les packages du Pipfile.lock
 pipenv sync --dev
-// commande alternative : pipenv install --dev
 
 // pour s'assurer que tous les packets ont bien été installés
 pipenv run pip freeze
