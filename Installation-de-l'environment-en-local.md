@@ -93,7 +93,7 @@ pipenv run python manage.py compilemessages
 ### Frontend assets
 
 ```
-npm install -g sass
+npm install -g sass  // si il y a des soucis de permissions : https://stackoverflow.com/a/60791736
 npm install
 ```
 
