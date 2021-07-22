@@ -44,4 +44,4 @@ Par conséquent, plus le modèle de données que vous mettrez à disposition se 
 
 ### 3. Utiliser l'API de publication Aides-territoires
 
-**Note : API en cours de réflexion, nous contacter pour plus de détails. Nous privilégions actuellement l'ajout manuel d'aides via nos formulaires.**
+**Note : API en cours de réflexion, nous contacter pour plus de détails pour voir comment automatiser l'intégration de vos données via une API de publication des aides.**
