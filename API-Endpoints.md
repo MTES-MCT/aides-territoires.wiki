@@ -10,19 +10,19 @@ https://aides-territoires.beta.gouv.fr/swagger/?version=1.2
 
 List : https://aides-territoires.beta.gouv.fr/api/aids/
 
-Details : https://aides-territoires.beta.gouv.fr/api/aids/<slug>/
+Details : https://aides-territoires.beta.gouv.fr/api/aids/<slug>
 
 ### Porteurs d'aides
 
 List : https://aides-territoires.beta.gouv.fr/api/backers/
 
-Details : https://aides-territoires.beta.gouv.fr/api/backers/<id>/
+Details : https://aides-territoires.beta.gouv.fr/api/backers/<id>
 
 ### Périmètres
 
 List : https://aides-territoires.beta.gouv.fr/api/perimeters/
 
-Details : https://aides-territoires.beta.gouv.fr/api/perimeters/<id>/
+Details : https://aides-territoires.beta.gouv.fr/api/perimeters/<id>
 
 ### Also
 
