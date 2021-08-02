@@ -68,8 +68,8 @@ pg_restore --clean --if-exists --no-owner --no-privileges --no-comments -d aides
 Pour réparer des potentiels soucis de privilèges...
 ```
 psql -d aides -c 'GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO aides;'
-psql -d aides -c 'GRANT ALL SEQUENCES ON ALL TABLES IN SCHEMA public TO aides;'
-psql -d aides -c 'GRANT ALL FUNCTIONS ON ALL TABLES IN SCHEMA public TO aides;'
+psql -d aides -c 'GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO aides;'
+psql -d aides -c 'GRANT ALL PRIVILEGES ON ALL FUNCTIONS IN SCHEMA public TO aides;'
 ```
 
 Lancer les migrations (si le dump de la base de donnée est ancien)
