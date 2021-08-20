@@ -56,6 +56,9 @@ Avoir un postgres qui tourne en local ([Postgres.app](https://postgresapp.com/) 
 // créer un utilisateur
 psql -c "CREATE USER aides WITH CREATEDB PASSWORD 'aides';" -U postgres
 
+// si la db 'aides' existe déjà, le mieux est de la supprimer
+dropdb aides
+
 // créer la base de donnée (vide pour l'instant)
 psql -c "CREATE DATABASE aides OWNER aides;" -U postgres
 ```
