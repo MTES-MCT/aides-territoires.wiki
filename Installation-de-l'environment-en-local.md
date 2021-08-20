@@ -72,6 +72,7 @@ psql -d aides -c 'GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO aide
 psql -d aides -c 'GRANT ALL PRIVILEGES ON ALL FUNCTIONS IN SCHEMA public TO aides;'
 // voire même
 psql -d aides -c 'REASSIGN OWNED BY <user> TO aides;'
+// to get <user>, do psql > 'select current_user;'
 ```
 
 Lancer les migrations (si le dump de la base de donnée est ancien)
