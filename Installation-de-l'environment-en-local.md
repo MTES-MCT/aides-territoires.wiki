@@ -4,11 +4,12 @@
 ## Prérequis
 
 Installer : 
+- python 3
 - git
 - pipenv
 - postgres
 - npm
-- gettext (Ubuntu : `apt get install -y gettext`)
+- gettext (sous Ubuntu : `apt install -y gettext`)
 - geckodriver
 
 ## Cloner le repository
