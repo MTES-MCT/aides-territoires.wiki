@@ -98,6 +98,34 @@ Attention cette commande `pg_restore` peut prendre plusieurs minutes.
     ./manage.py loaddata /tmp/uploads/projects.json
 
 
+## Faire un clean de la DB de staging
+
+Il est possible de recréer la DB de staging. Ça peut-être utile, par exemple quand il y a des soucis avant de faire une restauration de la DB de prod.
+
+1. Supprimer la DB de staging dans l'interface Scalingo
+2. Pour l'appli aides-terr-staging : Modifier la variable d'environnement PARENT_DATABASE_URL :
+- Il faut qu'elle ait la même valeur que SCALINGO_POSTGRESQL_URL
+- La SCALINGO_POSTGRESQL_URL est automatiquement mise à jour au moment où on crée le add-ons Postgresql
+- La variable PARENT_DATABASE_URL est utilisé pour créer les données des review app
+
+3. Pour l'appli aides-terr-pp-staging : Modifier la variable d'environnement DATABASE_URL.
+- Il faut qu'elle ait la même valeur que SCALINGO_POSTGRESQL_URL de l'appli aides-terr-staging
+
+4. Redémarrer les containers des deux appli : aides-terr-staging et aides-terr-pp-staging
+
+
+## Restaurer la DB de prod
+
+1. Se connecter à un one-off container de staging:
+
+scalingo --app aides-terr-staging run bash
+
+2. Lancer le script de restauration
+
+3. Dans l'admin staging, modifier la valeur de "Site" :
+- https://staging.aides-territoires.incubateur.net/admin/sites/site/
+
+
 ## À propos de pathlib
 
 Dans les fichiers `settings.scalingo` nous utilisons la librairie standard python `pathlib` pour manipuler les répertoires.
