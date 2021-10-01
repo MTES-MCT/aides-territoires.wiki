@@ -104,8 +104,8 @@ Il est possible de recréer la DB de staging. Ça peut-être utile, par exemple 
 
 1. Supprimer la DB de staging dans l'interface Scalingo
 2. Pour l'appli aides-terr-staging : Modifier la variable d'environnement PARENT_DATABASE_URL :
-- Il faut qu'elle ait la même valeur que SCALINGO_POSTGRESQL_URL
-- La SCALINGO_POSTGRESQL_URL est automatiquement mise à jour au moment où on crée le add-ons Postgresql
+- Il faut qu'elle ait la même valeur que SCALINGO_POSTGRESQL_URL (`echo SCALINGO_POSTGRESQL_URL` depuis le one-off-container)
+- La SCALINGO_POSTGRESQL_URL est automatiquement mise à jour au moment où on crée le addons Postgresql
 - La variable PARENT_DATABASE_URL est utilisé pour créer les données des review app
 
 3. Pour l'appli aides-terr-pp-staging : Modifier la variable d'environnement DATABASE_URL.
@@ -122,9 +122,11 @@ scalingo --app aides-terr-staging run bash
 
 2. Lancer le script de restauration
 
-3. Dans l'admin staging, modifier la valeur de "Site" :
-- https://staging.aides-territoires.incubateur.net/admin/sites/site/
+`bash scripts/restore_db_from_prod.sh`
 
+3. Dans l'admin staging, modifier la valeur de "Site" :
+
+`staging.aides-territoires.incubateur.net/`
 
 ## À propos de pathlib
 
