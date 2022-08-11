@@ -110,6 +110,8 @@ npm install
 pipenv run py.test
 ```
 
+Si les tests ne passent pas (problème d'extension postgresql), consulter [la documentation d'onboarding](https://github.com/MTES-MCT/aides-territoires/blob/master/ONBOARDING.md#lancement-des-tests).
+
 ## Lancer l'application
 
 ```
