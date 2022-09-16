@@ -6,11 +6,15 @@
 Installer : 
 - python 3
 - git
+- flite (pour le générateur de captchas)
 - pipenv
 - postgres
+- postgresql-contrib
 - npm
 - gettext (sous Ubuntu : `apt install -y gettext`)
 - geckodriver
+- ruby-sass
+
 
 ## Cloner le repository
 
@@ -99,8 +103,12 @@ pipenv run python manage.py compilemessages
 
 ### Frontend assets
 
+Si sass n'est pas déjà installé de manière globale: 
 ```
 npm install -g sass  // si il y a des soucis de permissions : https://stackoverflow.com/a/60791736
+```
+
+```
 npm install
 ```
 
