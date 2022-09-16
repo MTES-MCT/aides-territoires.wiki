@@ -128,6 +128,15 @@ pipenv run python manage.py runserver
 
 L'application est disponible sur http://127.0.0.1:8000/ ou http://aides-territoires.local:8000/
 
+## Lancer l'appliation pour les minisites (pages personnalisées) :
+
+```
+pipenv run python manage.py runserver 8001 --settings minisites.settings.local
+```
+
+La version dev du minisite sera alors accessible à l'adresse http://127.0.0.1:8001/ ou http://francemobilites.aides-territoires.local:8001/
+
+
 ## Autres commandes utiles
 
 ```
