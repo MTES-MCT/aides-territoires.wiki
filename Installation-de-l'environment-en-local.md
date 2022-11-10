@@ -92,6 +92,13 @@ pipenv run python manage.py migrate
 
 (Toujours dans le dossier `/src`)
 
+### Pre-commit hooks
+Lancer la commande `pre-commit install` pour activer les pre-commits.
+
+Notes : 
+- il est possible de faire une vérification de l'ensemble des fichiers avec `pre-commit run --all-files`
+- il est possible d'ignorer les pre-commit hooks en ajoutant le paramètre `--no-verify` à la commande `git commit`
+
 ### Traductions
 
 (Voir le README. En voie de suppression)
