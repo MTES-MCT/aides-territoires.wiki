@@ -13,7 +13,7 @@ Installer :
 - npm
 - gettext (sous Ubuntu : `apt install -y gettext`)
 - geckodriver
-- ruby-sass
+- sassc
 
 
 ## Cloner le repository
