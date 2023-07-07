@@ -48,8 +48,8 @@ pipenv run pip freeze
 ## Variables d'environment
 
 - Dupliquer le fichier `.env.example` et renommer en `.env.local`
-- modifier `ALLOWED_HOSTS` : `.aides-territoires.local,aides.francemobilites.fr,aides.local,francemobilites.aides-territoires.local,127.0.0.1`
-- rajouter en bas du fichier `/etc/hosts` (ouvrir avec sudo) : `127.0.0.1 aides-territoires.local francemobilites.aides-territoires.local`
+- modifier `ALLOWED_HOSTS` : `.aides-territoires.localhost,aides.francemobilites.fr,aides.localhost,francemobilites.aides-territoires.localhost,127.0.0.1`
+- rajouter en bas du fichier `/etc/hosts` (ouvrir avec sudo) : `127.0.0.1 aides-territoires.localhost francemobilites.aides-territoires.localhost`
 
 ## PostgreSQL (base de données)
 
@@ -128,21 +128,35 @@ pipenv run py.test
 Si les tests ne passent pas (problème d'extension postgresql), consulter [la documentation d'onboarding](https://github.com/MTES-MCT/aides-territoires/blob/master/ONBOARDING.md#lancement-des-tests).
 
 ## Lancer l'application
+```
+make runserver
+```
+
+ce qui équivaut à 
 
 ```
-pipenv run python manage.py runserver
+pipenv run python manage.py runserver aides-territoires.localhost:8000
 ```
+(il est possible de changer le domaine ou le port utilisé en modifiant la valeur de `LOCAL_PATH` dans `.env.local`)
 
-L'application est disponible sur http://127.0.0.1:8000/ ou http://aides-territoires.local:8000/
+L'application est disponible sur http://127.0.0.1:8000/ ou http://aides-territoires.localhost:8000/
 
 ## Lancer l'appliation pour les minisites (pages personnalisées) :
 
 ```
-pipenv run python manage.py runserver 8001 --settings minisites.settings.local
+make runserver_pp
 ```
 
-La version dev du minisite sera alors accessible à l'adresse http://127.0.0.1:8001/ ou http://francemobilites.aides-territoires.local:8001/
+qui équivaut à 
 
+```
+
+pipenv run python manage.py runserver francemobilites.aides-territoires.localhost:8001 --settings minisites.settings.local
+```
+
+La version dev du minisite sera alors accessible à l'adresse http://127.0.0.1:8001/ ou http://francemobilites.aides-territoires.localhost:8001/
+
+(il est possible de changer le domaine ou le port utilisé en modifiant la valeur de `LOCAL_PATH_PP` dans `.env.local`)
 
 ## Autres commandes utiles
 
@@ -154,5 +168,5 @@ pipenv run python manage.py shell
 python manage.py createsuperuser --email admin@example.com
 
 // se connecter à l'admin
-http://aides-territoires.local:8000/admin/
+http://aides-territoires.localhost:8000/admin/
 ```
